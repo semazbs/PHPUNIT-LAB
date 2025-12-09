@@ -1,0 +1,1 @@
+{"version":1,"defects":[],"times":{"StackTest::testPush":0.003,"StackTest::testPop":0,"StackTest::testIsEmpty":0,"StackTest::testPopFromEmptyStack":0.001,"StackTest::testMultipleOperations":0}}
